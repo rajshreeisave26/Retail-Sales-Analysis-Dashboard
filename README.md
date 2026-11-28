@@ -2,6 +2,9 @@
 Interactive Retail Sales Analysis Dashboard using Microsoft Excel
 # 📊 Retail Sales Analysis Dashboard | Microsoft Excel
 
+## Dashboard Preview
+![Retail Sales Dashboard](Dashboard_Preview.png)
+
 ## 📌 Project Overview
 
 This project focuses on analyzing retail sales data using Microsoft Excel to identify business trends, evaluate profitability, and understand sales performance.
